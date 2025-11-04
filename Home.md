@@ -1,4 +1,4 @@
-Bem vindos ao projeto de Portfólio Pessoal da Mentoria 2.0 do Júlio de Lima
+Bem vindos ao projeto de Portfólio Pessoal.
 
 📡 Monitor Cidadão API
 ---
