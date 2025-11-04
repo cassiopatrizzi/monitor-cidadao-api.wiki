@@ -29,4 +29,4 @@
 [evidencia de testes RN05](url)
 
 [<img width="50" height="50" alt="icons8-botão-para-trás-50" src="https://github.com/user-attachments/assets/de0b555a-fb4b-4402-9f11-f469e2618f77" />
-](https://github.com/cassiopatrizzi/monitor-cidadao-api/wiki/Home/_edit)
+](https://github.com/cassiopatrizzi/monitor-cidadao-api/wiki/Home/)
