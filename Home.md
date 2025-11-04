@@ -18,6 +18,6 @@ API RESTful para monitoramento de índices que influenciam a vida dos moradores 
 
 ➡️ Acesse a seção [Bug](https://github.com/sidineiramossilva/ppp-agenda-simples-api/issues) para visualizar os bugs encontrados durante os testes.
 
-➡️ Acesse a seção [Swagger](https://github.com/sidineiramossilva/ppp-agenda-simples-api/wiki/swagger.md) para visualizar a documentação detalhada de como utilizar.
+➡️ Acesse a seção [Swagger](https://github.com/cassiopatrizzi/monitor-cidadao-api/wiki/swagger-api%E2%80%90docs) para visualizar a documentação detalhada de como utilizar.
 
 
