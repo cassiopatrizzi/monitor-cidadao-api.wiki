@@ -1,3 +1,6 @@
+[<img width="35" height="35" alt="icons8-botão-para-trás-50" src="https://github.com/user-attachments/assets/de0b555a-fb4b-4402-9f11-f469e2618f77" />
+](https://github.com/cassiopatrizzi/monitor-cidadao-api/wiki/Home/)
+
 # 🧪 Plano e Estratégia de Testes Adaptada
 
 ## 1. Épico e Estimativa Geral de Esforço em Testes
