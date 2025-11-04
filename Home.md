@@ -14,27 +14,22 @@ API RESTful para monitoramento de índices que influenciam a vida dos moradores 
 
 🧪 **Casos de Testes**
 
-[casos de teste RN01](url)
-
-[casos de teste RN02](url)
-
-[casos de teste RN03](url)
-
-[casos de teste RN04](url)
-
-[casos de teste RN05](url)
-
+➡️ Acesse a seção [Regras de negócio da aplicação](https://github.com/cassiopatrizzi/monitor-cidadao-api/wiki/Regras-de-Neg%C3%B3cio) para visualizar todos os épicos, user stories e critérios de aceite detalhados.
 
 🖼️ **Evidências de Testes**
 
-[evidencia de testes RN01](url)
 
-[evidencia de testes RN02](url)
 
-[evidencia de testes RN03](url)
 
-[evidencia de testes RN04](url)
 
-[evidencia de testes RN05](url)
+➡️ Acesse a seção [Swagger](https://github.com/sidineiramossilva/ppp-agenda-simples-api/wiki/swagger.md) para visualizar a documentação detalhada de como utilizar.
+
+➡️ Acesse a seção [Plano de Testes](https://github.com/sidineiramossilva/ppp-agenda-simples-api/wiki/plano-de-testes.md) para visualizar o escopo.
+
+➡️ Acesse a seção [Condições de Testes](https://github.com/sidineiramossilva/ppp-agenda-simples-api/wiki/Condicoes-de-Testes.md) para visualizar os requisitos testados.
+
+➡️ Acesse a seção [Postman](https://github.com/sidineiramossilva/ppp-agenda-simples-api/wiki/postman.md) para visualizar as execuções do testes com relatório de evidências.
+
+➡️ Acesse a seção [Bug](https://github.com/sidineiramossilva/ppp-agenda-simples-api/issues) para visualizar os bugs encontrados durante os testes.
 
 
