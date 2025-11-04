@@ -12,7 +12,7 @@ API RESTful para monitoramento de índices que influenciam a vida dos moradores 
 
 ➡️ Acesse a seção [Regras de negócio da aplicação](https://github.com/cassiopatrizzi/monitor-cidadao-api/wiki/regras%E2%80%90de%E2%80%90negocio) para visualizar as regras de negócio e critérios de aceite detalhados.
 
-➡️ Acesse a seção [Plano de Testes](https://github.com/sidineiramossilva/ppp-agenda-simples-api/wiki/plano-de-testes.md) para visualizar o escopo.
+➡️ Acesse a seção [Plano de Testes](https://github.com/cassiopatrizzi/monitor-cidadao-api/wiki/plano%E2%80%90de%E2%80%90testes) para visualizar o escopo.
 
 ➡️ Acesse a seção [Condições de Testes](https://github.com/sidineiramossilva/ppp-agenda-simples-api/wiki/Condicoes-de-Testes.md) para visualizar os requisitos testados.
 
