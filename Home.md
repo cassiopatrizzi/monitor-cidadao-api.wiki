@@ -16,7 +16,7 @@ API RESTful para monitoramento de índices que influenciam a vida dos moradores 
 
 ➡️ Acesse a seção [Postman](https://github.com/cassiopatrizzi/monitor-cidadao-api/wiki/evidencias%E2%80%90postman) para visualizar as execuções do testes com relatório de evidências.
 
-➡️ Acesse a seção [Bug](https://github.com/cassiopatrizzi/monitor-cidadao-api/wiki/issues%E2%80%90bugs) para visualizar os bugs encontrados durante os testes.
+➡️ Acesse a seção [Bugs](https://github.com/cassiopatrizzi/monitor-cidadao-api/issues) para visualizar os bugs encontrados durante os testes.
 
 ➡️ Acesse a seção [Swagger](https://github.com/cassiopatrizzi/monitor-cidadao-api/wiki/swagger-api%E2%80%90docs) para visualizar a documentação detalhada de como utilizar.
 
