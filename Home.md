@@ -10,15 +10,7 @@ API RESTful para monitoramento de índices que influenciam a vida dos moradores 
 
 ⚙️ **Regras de Negócio** 
 
-➡️ Acesse a seção [Regras de negócio da aplicação](https://github.com/cassiopatrizzi/monitor-cidadao-api/wiki/regras%E2%80%90de%E2%80%90negocio) para visualizar todos os épicos, user stories e critérios de aceite detalhados.
-
-🖼️ **Evidências de Testes**
-
-
-
-
-
-➡️ Acesse a seção [Swagger](https://github.com/sidineiramossilva/ppp-agenda-simples-api/wiki/swagger.md) para visualizar a documentação detalhada de como utilizar.
+➡️ Acesse a seção [Regras de negócio da aplicação](https://github.com/cassiopatrizzi/monitor-cidadao-api/wiki/regras%E2%80%90de%E2%80%90negocio) para visualizar as regras de negócio e critérios de aceite detalhados.
 
 ➡️ Acesse a seção [Plano de Testes](https://github.com/sidineiramossilva/ppp-agenda-simples-api/wiki/plano-de-testes.md) para visualizar o escopo.
 
@@ -27,5 +19,7 @@ API RESTful para monitoramento de índices que influenciam a vida dos moradores 
 ➡️ Acesse a seção [Postman](https://github.com/sidineiramossilva/ppp-agenda-simples-api/wiki/postman.md) para visualizar as execuções do testes com relatório de evidências.
 
 ➡️ Acesse a seção [Bug](https://github.com/sidineiramossilva/ppp-agenda-simples-api/issues) para visualizar os bugs encontrados durante os testes.
+
+➡️ Acesse a seção [Swagger](https://github.com/sidineiramossilva/ppp-agenda-simples-api/wiki/swagger.md) para visualizar a documentação detalhada de como utilizar.
 
 
