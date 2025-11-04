@@ -10,7 +10,7 @@ API RESTful para monitoramento de índices que influenciam a vida dos moradores 
 
 ⚙️ **Regras de Negócio** 
 
-[Regras de negócio da aplicação](url)
+[Regras de negócio da aplicação](https://github.com/cassiopatrizzi/monitor-cidadao-api/wiki/Regras-de-Neg%C3%B3cio)
 
 🧪 **Casos de Testes**
 
