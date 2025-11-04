@@ -1,4 +1,10 @@
-🔗 # Documentação relacionda ao sistema Monitor Cidadão
+Bem vindos ao projeto de Portfólio pessoal da Mentoria 2.0 do Júlio de Lima
+
+📡 # Monitor Cidadão API
+
+API RESTful para monitoramento de índices que influenciam a vida dos moradores de uma cidade. Permite cadastro, autenticação, consulta e atualização de usuários, além de relatos e visualização de informações agregadas sobre qualidade do ar, prefeitura local, estabelecimentos ou serviços próximos (Google Places), baseados na localização do usuário.
+
+🔗 # Acesse a documentação relacionda ao sistema Monitor Cidadão
 
 ⚙️ ## Regras de Negócio 
 
@@ -28,5 +34,4 @@
 
 [evidencia de testes RN05](url)
 
-[<img width="50" height="50" alt="icons8-botão-para-trás-50" src="https://github.com/user-attachments/assets/de0b555a-fb4b-4402-9f11-f469e2618f77" />
-](https://github.com/cassiopatrizzi/monitor-cidadao-api/wiki/Home/)
+
