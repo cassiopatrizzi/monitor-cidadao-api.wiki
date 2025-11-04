@@ -14,7 +14,7 @@ API RESTful para monitoramento de índices que influenciam a vida dos moradores 
 
 ➡️ Acesse a seção [Plano de Testes](https://github.com/cassiopatrizzi/monitor-cidadao-api/wiki/plano%E2%80%90de%E2%80%90testes) para visualizar o escopo.
 
-➡️ Acesse a seção [Postman](https://github.com/sidineiramossilva/ppp-agenda-simples-api/wiki/postman.md) para visualizar as execuções do testes com relatório de evidências.
+➡️ Acesse a seção [Postman](https://github.com/cassiopatrizzi/monitor-cidadao-api/wiki/evidencias%E2%80%90postman) para visualizar as execuções do testes com relatório de evidências.
 
 ➡️ Acesse a seção [Bug](https://github.com/sidineiramossilva/ppp-agenda-simples-api/issues) para visualizar os bugs encontrados durante os testes.
 
