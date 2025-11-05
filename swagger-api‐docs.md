@@ -10,8 +10,12 @@ Este documento serve como referência para o uso da documentação Swagger da Mo
 ## 🚀 Como acessar a documentação Swagger
 
 - Após iniciar o projeto (`npm start`), acesse:
-  - [http://localhost:3000/api-docs](http://localhost:3000/api-docs)
+<div>
+<a href="http://localhost:3000/api-docs" target="_blank">http://localhost:3000/api-docs</a>
+</div>
+<div>
 - A interface Swagger permite explorar, testar e visualizar todos os endpoints da API.
+</div>
 
 ## 🛠️ Como usar o Swagger
 
