@@ -18,7 +18,7 @@ API RESTful para monitoramento de índices que influenciam a vida dos moradores 
 
 👨‍🚀  **Postman**
 
-<img width="14" height="14" align="center" alt="icons8-arrow-right-50" src="https://github.com/user-attachments/assets/a9ae3d52-8ea7-44cd-babb-306b276ceeb0" /> _Acesse a página [Postman](https://github.com/cassiopatrizzi/monitor-cidadao-api/wiki/evidencias%E2%80%90postman) para visualizar as execuções dos testes suas evidências._
+<img width="14" height="14" align="center" alt="icons8-arrow-right-50" src="https://github.com/user-attachments/assets/a9ae3d52-8ea7-44cd-babb-306b276ceeb0" /> _Acesse a página [Postman](https://github.com/cassiopatrizzi/monitor-cidadao-api/wiki/evidencias%E2%80%90postman) para visualizar as execuções dos testes e suas evidências._
 
 🐞 **Bugs**
 
@@ -26,6 +26,6 @@ API RESTful para monitoramento de índices que influenciam a vida dos moradores 
 
 📝 **Swagger**
 
-<img width="14" height="14" align="center" alt="icons8-arrow-right-50" src="https://github.com/user-attachments/assets/a9ae3d52-8ea7-44cd-babb-306b276ceeb0" /> _Acesse a página [Swagger](https://github.com/cassiopatrizzi/monitor-cidadao-api/wiki/swagger-api%E2%80%90docs) para visualizar a documentação detalhada de como utilizar._
+<img width="14" height="14" align="center" alt="icons8-arrow-right-50" src="https://github.com/user-attachments/assets/a9ae3d52-8ea7-44cd-babb-306b276ceeb0" /> _Acesse a página [Swagger](https://github.com/cassiopatrizzi/monitor-cidadao-api/wiki/swagger-api%E2%80%90docs) para visualizar a documentação detalhada e como utilizar._
 
 
