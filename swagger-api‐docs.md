@@ -3,8 +3,7 @@
 
 # 📡 Monitor Cidadão API - Guia Swagger
 
-Este documento serve como referência para o uso da documentação Swagger da Monitor Cidadão API. Ideal para adicionar ao Wiki do GitHub!
-
+Este documento serve como referência para o uso da documentação Swagger da Monitor Cidadão API.
 ---
 
 ## 🚀 Como acessar a documentação Swagger
