@@ -46,10 +46,9 @@ US01: Testar a seção de cadastro e login
 |   1    | Teste de cadastro de usuário com dados válidos    | Retorna status 201 Usuário cadastrado (não validado). E-mail de validação enviado | API |
 |   2    | Teste de cadastro com e-mail duplicado            | Retorna status 409 mensagem de erro E-mail já cadastrado                          | API |
 |   3    | Teste de cadastro com dados obrigatórios ausentes | Retorna status 400 mensagem de erro Dados obrigatórios ausentes                   | API |
-|   4    | Teste de login com dados válidos e e-mail validado| Retorna status 400 mensagem de erro Dados obrigatórios ausentes                   | API |
+|   4    | Teste de login com dados válidos e e-mail validado| Retorna status 200 Token gerado e e-mail validado                                 | API |
 |   5    | Teste de login com dados incorretos               | Retorna status 401 mensagem de erro de Credenciais inválidas                      | API |
 |   6    | Teste de login com e-mail não validado            | Retorna status 403 mensagem de erro de E-mail não validado                        | API |
-|   7    | Teste de acesso ao perfil sem token               | Retorna status 401 mensagem de Token não fornecido                                | API |
 
 US02: Testar a seção do perfil do usuário
 
@@ -68,9 +67,9 @@ US03: Testar a seção de relatórios
 
 |   ID   | Condição                                          | Resultado Esperado                                               | Camada |
 |--------|---------------------------------------------------|------------------------------------------------------------------|--------|
-|   1    | Teste de criação de relato válido                 | Retorna status 201 Relato criado                                 |  API   |
-|   2    | Teste de criação de relato sem dados obrigatórios | Retorna status 400, mensagem de erro Dados obrigatórios ausentes |  API   |
-|   3    | Teste de listagem de relatos (vazio)              | Retorna status 200; array vazio                                  |  API   |
+|   1    | Teste de criação de relato válido                 | Retorna status 201 Relato criado com sucesso                     |  API   |
+|   2    | Teste de criação de relato sem dados obrigatórios | Retorna status 400 Dados obrigatórios ausentes                   |  API   |
+|   3    | Teste de listagem de relatos (vazio)              | Retorna status 200 Não há relatos a serem exibidos               |  API   |
 |   4    | Teste de listagem de relatos (preenchido)         | Retorna status 200 Lista de relatos                              |  API   |      
 |   5    | Adicionar localização e tipo de estabelecimento   | Retorna status 200 Informações agregadas retornadas com sucesso  |  API   |
 
