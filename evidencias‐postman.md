@@ -9,7 +9,12 @@ A ferramenta Postman foi utilizada para a execução dos testes, que seguiram o 
 
 <details>
   <summary>US01.1</summary>
-![alt](evidencias/users/register-login/US01/US01_id_1.png)
+<ul>
+<li>
+<p><strong>Teste de cadastro de usuário com dados válidos</strong></p>
+</li>
+</ul>
+<img src="https://github.com/cassiopatrizzi/monitor-cidadao-api/blob/main/evidencias/users/register-login/US01/US01_id_1.png"
 </details>
 
 
