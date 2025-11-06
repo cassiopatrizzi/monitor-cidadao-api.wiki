@@ -1,13 +1,11 @@
 [Home](Home)
 
+[Regras de negócio da aplicação](regras-de-negocio)
 
+[Plano de Testes](plano-de-testes)
 
-[Regras de negócio da aplicação](Regras de negócio da aplicação)
+[Postman](evidencias-postman)
 
-[Plano de Testes](Plano de Testes)
+[Bugs](issues)
 
-[Postman](Postman)
-
-[Bugs](Bugs)
-
-[Swagger](Swagger)
+[Swagger](swagger-api-docs)
