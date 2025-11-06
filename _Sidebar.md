@@ -1,5 +1,3 @@
-[Home](https://github.com/cassiopatrizzi/monitor-cidadao-api/wiki)
-
 [Regras de negócio da aplicação](https://github.com/cassiopatrizzi/monitor-cidadao-api/wiki/regras%E2%80%90de%E2%80%90negocio)
 
 [Plano de Testes](https://github.com/cassiopatrizzi/monitor-cidadao-api/wiki/plano%E2%80%90de%E2%80%90testes)
