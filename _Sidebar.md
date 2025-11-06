@@ -1,11 +1,11 @@
-[Home](Home)
+[Home](https://github.com/cassiopatrizzi/monitor-cidadao-api/wiki)
 
-[Regras de negócio da aplicação](regras-de-negocio)
+[Regras de negócio da aplicação](https://github.com/cassiopatrizzi/monitor-cidadao-api/wiki/regras%E2%80%90de%E2%80%90negocio)
 
-[Plano de Testes](plano-de-testes)
+[Plano de Testes](https://github.com/cassiopatrizzi/monitor-cidadao-api/wiki/plano%E2%80%90de%E2%80%90testes)
 
-[Postman](evidencias-postman)
+[Postman](https://github.com/cassiopatrizzi/monitor-cidadao-api/wiki/evidencias%E2%80%90postman)
 
-[Bugs](issues)
+[Bugs](https://github.com/cassiopatrizzi/monitor-cidadao-api/issues)
 
-[Swagger](swagger-api-docs)
+[Swagger](https://github.com/cassiopatrizzi/monitor-cidadao-api/wiki/swagger-api%E2%80%90docs)
