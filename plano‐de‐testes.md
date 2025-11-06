@@ -43,33 +43,33 @@ US01: Testar a seção de cadastro e login
 
 |   ID   | Condição                                          | Resultado Esperado                                                             | Camada |
 |--------|---------------------------------------------------|--------------------------------------------------------------------------------|--------|
-|   1    | Teste de cadastro de usuário com dados válidos    | Retorna status 201 Usuário cadastrado (não validado). E-mail de validação enviado | API |
-|   2    | Teste de cadastro com e-mail duplicado            | Retorna status 409 mensagem de erro E-mail já cadastrado                          | API |
-|   3    | Teste de cadastro com dados obrigatórios ausentes | Retorna status 400 mensagem de erro Dados obrigatórios ausentes                   | API |
-|   4    | Teste de login com dados válidos e e-mail validado| Retorna status 200 Token gerado e e-mail validado                                 | API |
-|   5    | Teste de login com dados incorretos               | Retorna status 401 mensagem de erro de Credenciais inválidas                      | API |
-|   6    | Teste de login com e-mail não validado            | Retorna status 403 mensagem de erro de E-mail não validado                        | API |
+|   CT1  | Teste de cadastro de usuário com dados válidos    | Retorna status 201 Usuário cadastrado (não validado). E-mail de validação enviado | API |
+|   CT2  | Teste de cadastro com e-mail duplicado            | Retorna status 409 mensagem de erro E-mail já cadastrado                          | API |
+|   CT3  | Teste de cadastro com dados obrigatórios ausentes | Retorna status 400 mensagem de erro Dados obrigatórios ausentes                   | API |
+|   CT4  | Teste de login com dados válidos e e-mail validado| Retorna status 200 Token gerado e e-mail validado                                 | API |
+|   CT5  | Teste de login com dados incorretos               | Retorna status 401 mensagem de erro de Credenciais inválidas                      | API |
+|   CT6  | Teste de login com e-mail não validado            | Retorna status 403 mensagem de erro de E-mail não validado                        | API |
 
 US02: Testar a seção do perfil do usuário
 
 |   ID   | Condição                                          | Resultado Esperado                                                          | Camada |   
 |--------|---------------------------------------------------|-----------------------------------------------------------------------------|--------|
-|   1    | Teste de acesso ao perfil sem token               | Retorna status 401 mensagem de Token não fornecido                          |  API   | 
-|   2    | Teste de acesso ao perfil com token inválido      | Teste de acesso ao perfil com token inválido                                |  API   |
-|   3    | Teste de consulta de perfil autenticado           | Retorna status 200 Dados do usuário                                         |  API   |
-|   4    | Teste de atualização total do perfil - PUT        | Retorna status 200 Usuário atualizado                                       |  API   |
-|   5    | Teste de atualização parcial do perfil - PACTH    | Retorna status 200 Usuário atualizado                                       |  API   |
-|   6    | Teste de atualização total do perfil com dados obrigatórios ausentes - PUT | Retorna status 400 Dados obrigatórios ausentes     |  API   |
-|   7    | Teste de atualização parcial do perfil com dados obrigatórios ausentes - PATCH | Retorna status 400 Dados obrigatórios ausentes |  API   |
-|   8    | Teste de exclusão de perfil                       | Retorna status 204 Perfil excluído com sucesso. Nenhum conteúdo retornado   |  API   |
+|   CT1  | Teste de acesso ao perfil sem token               | Retorna status 401 mensagem de Token não fornecido                          |  API   | 
+|   CT2  | Teste de acesso ao perfil com token inválido      | Teste de acesso ao perfil com token inválido                                |  API   |
+|   CT3  | Teste de consulta de perfil autenticado           | Retorna status 200 Dados do usuário                                         |  API   |
+|   CT4  | Teste de atualização total do perfil - PUT        | Retorna status 200 Usuário atualizado                                       |  API   |
+|   CT5  | Teste de atualização parcial do perfil - PACTH    | Retorna status 200 Usuário atualizado                                       |  API   |
+|   CT6  | Teste de atualização total do perfil com dados obrigatórios ausentes - PUT | Retorna status 400 Dados obrigatórios ausentes     |  API   |
+|   CT7  | Teste de atualização parcial do perfil com dados obrigatórios ausentes - PATCH | Retorna status 400 Dados obrigatórios ausentes |  API   |
+|   CT8  | Teste de exclusão de perfil                       | Retorna status 204 Perfil excluído com sucesso. Nenhum conteúdo retornado   |  API   |
 
 US03: Testar a seção de relatórios
 
 |   ID   | Condição                                          | Resultado Esperado                                               | Camada |
 |--------|---------------------------------------------------|------------------------------------------------------------------|--------|
-|   1    | Teste de criação de relato válido                 | Retorna status 201 Relato criado com sucesso                     |  API   |
-|   2    | Teste de criação de relato sem dados obrigatórios | Retorna status 400 Dados obrigatórios ausentes                   |  API   |
-|   3    | Teste de listagem de relatos (vazio)              | Retorna status 200 Não há relatos a serem exibidos               |  API   |
-|   4    | Teste de listagem de relatos (preenchido)         | Retorna status 200 Lista de relatos                              |  API   |      
-|   5    | Adicionar localização e tipo de estabelecimento   | Retorna status 200 Informações agregadas retornadas com sucesso  |  API   |
+|   CT1  | Teste de criação de relato válido                 | Retorna status 201 Relato criado com sucesso                     |  API   |
+|   CT2  | Teste de criação de relato sem dados obrigatórios | Retorna status 400 Dados obrigatórios ausentes                   |  API   |
+|   CT3  | Teste de listagem de relatos (vazio)              | Retorna status 200 Não há relatos a serem exibidos               |  API   |
+|   CT4  | Teste de listagem de relatos (preenchido)         | Retorna status 200 Lista de relatos                              |  API   |      
+|   CT5  | Adicionar localização e tipo de estabelecimento   | Retorna status 200 Informações agregadas retornadas com sucesso  |  API   |
 
