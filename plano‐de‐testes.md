@@ -5,11 +5,11 @@
 
 ## 1. Épico e Estimativa Geral de Esforço em Testes
 
-|               Épico               |    Esforço    |
-|-----------------------------------|---------------|
-| Testar seção de cadastro e login  |  Baixo        |
-| Testar seção do perfil do usuário |  Baixo        |
-| Testar seção de relatórios        |  Baixo        |
+|               Épico                      |    Esforço    |
+|------------------------------------------|---------------|
+| Testar seção de cadastro e login         |  Baixo        |
+| Testar seção do perfil do usuário        |  Baixo        |
+| Testar seção de relatórios e informações |  Baixo        |
 
 ## 2. User Stories e Estimativa de Esforço em Testes
 Épico 1: Seção de cadastro e login
