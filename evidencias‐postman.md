@@ -115,7 +115,7 @@ A ferramenta Postman foi utilizada para a execução dos testes, que seguiram o 
 <p>Status: ✅ PASSOU</p>
 </details>
 
-### Relatórios
+### Relatórios / Informações
 
 <details>
   <summary><strong>US03 - Testar seção de relatórios e informações</strong></summary>
