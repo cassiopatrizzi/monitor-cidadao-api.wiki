@@ -4,6 +4,8 @@
 
 [Postman](https://github.com/cassiopatrizzi/monitor-cidadao-api/wiki/evidencias%E2%80%90postman)
 
+[Mochawesome](https://github.com/cassiopatrizzi/monitor-cidadao-api/wiki/mochawesome%E2%80%90report)
+
 [Bugs](https://github.com/cassiopatrizzi/monitor-cidadao-api/issues)
 
 [Swagger](https://github.com/cassiopatrizzi/monitor-cidadao-api/wiki/swagger-api%E2%80%90docs)
