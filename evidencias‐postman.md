@@ -49,7 +49,7 @@ A ferramenta Postman foi utilizada para a execução dos testes, que seguiram o 
   <p><strong>CT6 - Teste de login com e-mail não validado - Retorna status 403 mensagem de erro de E-mail não validado</strong></p>
 </li>
 </ul>
-<img src="https://github.com/cassiopatrizzi/monitor-cidadao-api/blob/main/evidencias/users/register-login/US01/US01_id_6.png"
+<img src="https://github.com/cassiopatrizzi/monitor-cidadao-api/blob/main/evidencias/postman/users/register-login/US01/US01_id_6.png"
 <p>Status: ✅ PASSOU</p>
 </details>
 
